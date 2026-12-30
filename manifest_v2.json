@@ -1,0 +1,63 @@
+{
+  "item": {
+    "id": "com.linote.skyrunner",
+    "restype": "quick_app",
+    "name": "霓虹天际跑者",
+    "description": "霓虹天际跑者是一款三车道滑板冲刺游戏。你操控滑板少年在霓虹夜空下的天际赛道上疾驰，左右拖动换道，躲开路障和无人机，收集金币和加速道具。60 秒内冲到终点算胜利，撞上 3 次则失败。方屏窄屏都适配，单手就能玩。",
+    "preview": [
+      "media/1000039139.webp",
+      "media/1000039140.webp",
+      "media/1000039141.webp"
+    ],
+    "icon": "media/1000039137.webp",
+    "cover": "media/1000039138.webp",
+    "author": [
+      {
+        "name": "Lino99",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "0.3.8",
+      "file_name": "downloads/skyrunner.rpk",
+      "versionCode": 12
+    },
+    "xmb10p": {
+      "version": "0.3.8",
+      "file_name": "downloads/skyrunner.rpk",
+      "versionCode": 12
+    },
+    "xmb11": {
+      "version": "0.3.8",
+      "file_name": "downloads/skyrunner.rpk",
+      "versionCode": 12
+    },
+    "xmb9": {
+      "version": "0.3.8",
+      "file_name": "downloads/skyrunner.rpk",
+      "versionCode": 12
+    },
+    "xmb9p": {
+      "version": "0.3.8",
+      "file_name": "downloads/skyrunner.rpk",
+      "versionCode": 12
+    }
+  },
+  "ext": {
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "resource",
+          "id": "kern"
+        },
+        {
+          "type": "resource",
+          "id": "canopus_manager"
+        }
+      ]
+    }
+  }
+}
