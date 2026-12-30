@@ -21,29 +21,29 @@
   "links": [],
   "downloads": {
     "xmb10": {
-      "version": "0.3.8",
+      "version": "0.3.9",
       "file_name": "downloads/skyrunner.rpk",
-      "versionCode": 12
+      "versionCode": 13
     },
     "xmb10p": {
-      "version": "0.3.8",
+      "version": "0.3.9",
       "file_name": "downloads/skyrunner.rpk",
-      "versionCode": 12
+      "versionCode": 13
     },
     "xmb11": {
-      "version": "0.3.8",
+      "version": "0.3.9",
       "file_name": "downloads/skyrunner.rpk",
-      "versionCode": 12
+      "versionCode": 13
     },
     "xmb9": {
-      "version": "0.3.8",
+      "version": "0.3.9",
       "file_name": "downloads/skyrunner.rpk",
-      "versionCode": 12
+      "versionCode": 13
     },
     "xmb9p": {
-      "version": "0.3.8",
+      "version": "0.3.9",
       "file_name": "downloads/skyrunner.rpk",
-      "versionCode": 12
+      "versionCode": 13
     }
   },
   "ext": {
